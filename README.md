@@ -109,23 +109,22 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
   - Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
   - Led 2–3 developers on architecture, standards and reviews.
 - **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
-  - Apps: [Savera Staff (Google Play)](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) · [Savera Furniture (Google Play)](https://play.google.com/store/apps/details?id=com.pgi.savera_storewell&hl=en_IN) · [Savera Furniture (App Store)](https://apps.apple.com/in/app/savera-furniture/id1494152302)
+  - Apps: [Savera Staff | (Android)](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) · [Savera Furniture (Android)](https://play.google.com/store/apps/details?id=com.pgi.savera_storewell&hl=en_IN) · [Savera Furniture (IOS)](https://apps.apple.com/in/app/savera-furniture/id1494152302)
 
 **Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
 *Senior Software Engineer – Mobile Platform & Backend Systems*
 - SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
-- SDKs: [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) · [Web](https://www.npmjs.com/package/xeno-sdk-web) · [Flutter](https://pub.dev/packages/xeno_flutter) · iOS (XenoIos) · React Native (react-native-xeno)
+- SDKs: [Android-SK](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) · [Web-SDK](https://www.npmjs.com/package/xeno-sdk-web) · [Flutter-SDK](https://pub.dev/packages/xeno_flutter) · iOS-SDK (XenoIos) · React Native - SDK (react-native-xeno)
 - Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
 - Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
 - Mentored 2–3 engineers; led design discussions and code reviews.
 
 **IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
-*Senior Software Engineer – Mobile Product Engineering | SpeakX*
+*Senior Software Engineer – Mobile Product Engineering | SpeakX* | - SpeakX app: [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [Ios](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 - Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
 - Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
 - GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
 - Short-form video, gamification, autoplay and media playback to 5M+ users.
-- SpeakX app: [Google Play](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [App Store](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 
 **CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
 *Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)* | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [IOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
