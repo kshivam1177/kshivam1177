@@ -29,7 +29,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source) | Node.js, TypeScript, Python**
 - Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
 
-**Deployment Manager: Release Automation for 30+ Multi-Tenant Servers | GitHub Actions, self-hosted runners, Bash**
+**[Deployment Manager](http://sfabuild.cboservices.co): Release Automation for 30+ Multi-Tenant Servers | GitHub Actions, self-hosted runners, Bash**
 - Cut full web and API deployments from 3–4 hours to 20–30 minutes with one person monitoring, replacing manual builds and Azure Pipelines with one centralised pipeline (some servers host around 100 companies each).
 - Made rollouts safe at scale: deploy to one server or all by company code, in parallel batches, skipping offline servers, isolating failures and sending one summary email.
 
@@ -37,7 +37,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
-- Cut web and API release time from 3–4 hours to 20–30 minutes across 30+ servers as the sole owner of the GitHub Actions pipeline (see Deployment Manager).
+- Cut web and API release time from 3–4 hours to 20–30 minutes across 30+ servers as the sole owner of the GitHub Actions pipeline (see [Deployment Manager](http://sfabuild.cboservices.co)).
 - Brought AI and automation to field users: shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
 
 **Savera Storewell (Freelance) — Jun 2026**

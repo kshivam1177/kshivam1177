@@ -105,7 +105,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 
 **Contract & Freelance — Jun 2026 – Oct 2026**
 - **CBO ERP Limited (Contract), Aug–Oct 2026:**
-  - Sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 3–4 hours to 20–30 minutes.
+  - [Deployment Manager](http://sfabuild.cboservices.co) — sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 3–4 hours to 20–30 minutes.
   - Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
   - Led 2–3 developers on architecture, standards and reviews.
 - **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
