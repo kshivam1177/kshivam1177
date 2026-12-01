@@ -8,7 +8,7 @@
   <p>
     <a href="https://linkedin.com/in/kshivam1177"><img src="assets/linkedin-chip.svg" alt="LinkedIn" /></a>
     <a href="mailto:kshivam1177@gmail.com"><img src="assets/email-chip.svg" alt="Email" /></a>
-    <a href="tel:+917065233064"><img src="assets/mobile-chip.svg" alt="Mobile" /></a>
+    <a href="tel:+917065233064"><img src="assets/mobile-chip.svg" alt="91-7065233064" /></a>
   </p>
 </div>
 
