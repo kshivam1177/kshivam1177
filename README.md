@@ -26,11 +26,6 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 > *"Engineering is not just about building features; it's about architecting systems that learn and adapt."*
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshivam1177&layout=compact&hide_border=true&title_color=0e75b6&icon_color=0e75b6&text_color=586069&bg_color=ffffff00" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=kshivam1177&show_icons=true&hide_border=true&title_color=0e75b6&icon_color=0e75b6&text_color=586069&bg_color=ffffff00" width="45%" />
-</div>
-
 ---
 
 ### 🛠️ Core Stack Matrix
