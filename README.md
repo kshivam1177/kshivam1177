@@ -9,7 +9,7 @@
     <tr>
       <td align="center">
         <a href="https://linkedin.com/in/kshivam1177"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-        <a href="https://kshivam1177.github.io/kshivam1177"><img src="https://img.shields.io/badge/Portfolio-2F7D7A?style=for-the-badge&logo=googlesheets&logoColor=white" /></a>
+        <a href="https://kshivam1177.github.io/kshivam1177"><img src="https://img.shields.io/badge/Portfolio-2F7D7A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
         <a href="mailto:kshivam1177@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
       </td>
     </tr>
