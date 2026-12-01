@@ -1,13 +1,16 @@
 <h1 style="color:#2E7D32;">Shivam Kumar</h1>
+
 **Flutter Engineer III | Flutter · Architecture · State Management · CI/CD**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
+
 Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at scale — 330K+ daily active users, 5M+ learners, cross-platform SDKs across 10+ apps. Deep expertise in Flutter architecture, widget lifecycle, state management (Bloc, Provider, Riverpod, GetX), performance profiling, and shared mobile tooling. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
 <span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs<br />Feature delivery 50%+ faster with backend-driven UI | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
+
 - **Flutter & Dart:** Flutter, Dart, Bloc, Provider, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, widget lifecycle, performance profiling, unit and widget testing
 - **Mobile:** Android (Kotlin), iOS (Swift), React Native, cross-platform SDKs, offline-first systems
 - **Architecture:** Clean Architecture, MVVM, modular architecture, event-driven services
@@ -55,10 +58,12 @@ Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at sc
 - Built Android features for service booking and comparison, with asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
+
 - **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
 - **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
+
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

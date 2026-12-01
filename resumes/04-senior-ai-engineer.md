@@ -1,13 +1,16 @@
 <h1 style="color:#2E7D32;">Shivam Kumar</h1>
+
 **Senior AI Engineer | Agentic AI · RAG · MCP · LLM Platforms · Python**
 New Delhi, India (open to remote) | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
+
 AI engineer who ships agents and RAG systems to production and has the platform depth to keep them running. 9+ years building at scale: apps for 330K+ daily users and 5M+ learners, a notification platform sending 2–3 million messages a day. Recently built and deployed an AI pull-request review agent, a single-tenant AI assistant and an open-source MCP server with 58 tools, and cut a 30+ server release process from 3–4 hours to 20–30 minutes. AI-native every day with Claude Code, Codex, Antigravity and GitHub Copilot (custom skills, sub-agents, MCP servers, hooks).
 
 <span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | [ReviewFox](https://ai-review-fox.navnitblister.com/), deployed: reviews every pull request automatically and posts inline comments, with no human trigger<br />Release automation, 30+ servers: full deployments cut from 3–4 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
+
 - **Agentic AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails
 - **AI-Native Development:** Claude Code, Codex, Antigravity, GitHub Copilot, custom skills, sub-agents, hooks
 - **Backend & Data:** Python, FastAPI, Node.js, TypeScript, Next.js, REST, Spring Boot
@@ -17,6 +20,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama)
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">AI Projects</h2>
+
 **ReviewFox: AI Pull Request Review Agent | GitHub Actions, REST API, LLM (Groq free tier) | Deployed** | [Live](https://ai-review-fox.navnitblister.com/)
 - Automated first-pass code review: the agent posts inline GitHub comments on architecture, naming, and each repo's own guidelines, with no human trigger.
 - Zero-touch: a GitHub Actions workflow calls one REST endpoint on PR creation; review and comment posting run fully in the backend.
@@ -69,4 +73,5 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Built service booking, comparison workflows and background processing.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
+
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

@@ -1,13 +1,16 @@
 <h1 style="color:#2E7D32;">Shivam Kumar</h1>
+
 **Senior Mobile Engineer | Android · Platform SDKs · Kotlin · MVVM & Clean Architecture**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
+
 Senior Android engineer with 9+ years of mobile engineering experience across native Android/Kotlin, iOS, and cross-platform architecture — shipping to 330K+ daily active users and 5M+ learners. Owns features end-to-end with Product and Design, from Android UI/UX through backend services and release reliability, and has led engineering teams through fast, high-quality release cycles. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
 <span style="color:#2E7D32;"><b>Selected Impact:</b></span> Android SDK adopted by 10+ enterprise apps, integration 1 week → 1–2 days | 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners<br />2–3M notifications/day at 90% delivery | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
+
 - **Android:** Kotlin, Android SDK, Coroutines, Kotlin Flow, Dagger 2, MVVM, Clean Architecture, SQLite, JUnit
 - **iOS & Cross-Platform:** iOS, Swift, Flutter, Dart, React Native, platform channels, cross-platform SDKs, widget testing
 - **Mobile Services:** Firebase, Firebase Crashlytics, push notifications, deep linking, New Relic, offline-first systems, Hive, Isolates
@@ -58,10 +61,12 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 - Improved app performance; worked in Agile teams using Jira and Git.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
+
 - **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
+
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

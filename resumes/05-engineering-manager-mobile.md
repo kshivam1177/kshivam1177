@@ -1,13 +1,16 @@
 <h1 style="color:#2E7D32;">Shivam Kumar</h1>
+
 **Engineering Manager, Mobile | Mobile Engineering · Backend Architecture · Team Leadership**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
+
 Engineering manager for mobile with 9+ years building large-scale mobile and backend platforms across Android, iOS, Flutter, and distributed systems — and leading the teams that shipped them. Led teams of up to 6 engineers on weekly release cycles, owning the technical roadmap, architecture, and engineering quality. Measurable outcomes: SDKs adopted by 10+ enterprise apps, a notification platform at 2–3M messages a day, apps serving 330K+ daily users and 5M+ learners, deployments cut from 3–4 hours to 20–30 minutes. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
 <span style="color:#2E7D32;"><b>Selected Impact:</b></span> Led teams of up to 6 engineers | Weekly release cycle for SpeakX (5M+ users) | 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery<br />330K+ daily active users | Feature delivery 50%+ faster | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
+
 - **Leadership:** Team mentoring (up to 6), technical roadmap ownership, technical design reviews, code reviews, release ownership, engineering quality, cross-functional collaboration
 - **Mobile:** Flutter, Dart, Android (Kotlin), iOS (Swift), React Native, cross-platform SDKs, offline-first systems
 - **Backend & Architecture:** Python, FastAPI, Spring Boot, Node.js/TypeScript, REST, system design, distributed systems, Clean Architecture, MVVM, event-driven services
@@ -53,10 +56,12 @@ Engineering manager for mobile with 9+ years building large-scale mobile and bac
 - Built Android features for service booking and comparison, with asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
+
 - **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
 - **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
+
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

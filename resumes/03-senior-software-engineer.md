@@ -1,13 +1,16 @@
 <h1 style="color:#2E7D32;">Shivam Kumar</h1>
+
 **Senior Software Engineer | Mobile & Backend · GenAI**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
+
 Senior Software Engineer with 9+ years building mobile platforms, backend systems, and AI-assisted products end to end — and measuring the results: SDKs adopted by 10+ enterprise apps, 2–3M notifications a day at 90% delivery, deployments cut from hours to minutes, and apps serving 330K+ daily users and 5M+ learners. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
 <span style="color:#2E7D32;"><b>Selected Impact:</b></span> 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users<br />5M+ learners | Deployments 3–4 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
+
 - **Mobile & SDKs:** Flutter, Dart, Android (Kotlin), iOS (Swift), React Native, platform channels, cross-platform SDKs, offline-first sync, SQLite, Hive
 - **Backend & Cloud:** Python, FastAPI, Node.js/TypeScript, Spring Boot, REST, AWS, Docker, Kubernetes, GCP
 - **AI-Native:** Claude Code, Antigravity, Codex, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, RAG
@@ -54,10 +57,12 @@ Senior Software Engineer with 9+ years building mobile platforms, backend system
 - Built Android features for service booking and comparison, with asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
+
 - **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
 - **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
+
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020
