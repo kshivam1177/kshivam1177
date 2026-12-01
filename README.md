@@ -91,7 +91,7 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 | Project | What it is | Impact |
 | --- | --- | --- |
-| **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/)** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
+| **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/)** | Single-tenant AI assistant — answers from a company's documents, databases and APIs | Deployed; grounded answers with conversational memory |
 | **[ReviewFox](https://ai-review-fox.navnitblister.com/)** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
 | **[AndroidMCP-Framwork](https://www.npmjs.com/package/androidmcp-framework)** | Open-source MCP server for Android | 58 tools across 11 workflows |
 | **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
@@ -145,9 +145,12 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 <summary><b>🧠 AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
 <br />
 
-A high-performance retrieval-augmented generation system designed for context-aware automation — a multi-tenant RAG chat agent that answers from a company's own data, with a Python/FastAPI backend and a Next.js chat UI.
+A single-tenant AI assistant that answers questions from a company's own documents (PDF, Word, text, Excel), connects to its database to answer real-time questions, calls APIs on request, and sends scheduled reports — with a Python/FastAPI backend and a Next.js chat UI.
 <ul>
-  <li><b>Grounded answers:</b> ingestion pipelines turn PDFs, documents, CSVs, API specs and database schemas into embeddings and vector search, with retrieval orchestration, conversational memory and configurable LLM providers.</li>
+  <li><b>Grounded answers:</b> answers questions from company-provided documents — PDF, Word, text and Excel — using retrieval over embeddings and vector search, with conversational memory and configurable LLM providers.</li>
+  <li><b>Live data:</b> connects to the company's database, builds and executes queries to answer real-time questions, and calls APIs when asked, returning the result in chat.</li>
+  <li><b>Scheduled reports:</b> runs a data query or an API call on a schedule and sends the report daily or at a set time.</li>
+  <li><b>Email &amp; follow-ups:</b> sends emails and collects information from people when needed.</li>
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>

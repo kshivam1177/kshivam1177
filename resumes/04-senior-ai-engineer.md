@@ -22,9 +22,10 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Zero-touch: a GitHub Actions workflow calls one REST endpoint on PR creation; review and comment posting run fully in the backend.
 - Triage-ready output: three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.
 
-**AI-Powered RAG Chat Agent | Python, FastAPI, OpenAI APIs, Vector Search, Next.js | Deployed**
-- Gave a company a chat agent that answers from its own data, with a Python backend and a Next.js chat UI.
-- Kept answers grounded: ingestion pipelines turn PDFs, documents, CSVs, API specs and database schemas into embeddings and vector search, with retrieval orchestration, conversational memory and configurable LLM providers.
+**AI - Clever Owl: Single-Tenant AI Assistant | Python, FastAPI, OpenAI APIs, Vector Search, Next.js | Deployed**
+- Gave a company a single-tenant AI assistant that answers questions from its own documents (PDF, Word, text, Excel), with a Python backend and a Next.js chat UI.
+- Answers real-time questions from live data: connects to the company's database, builds and executes queries, and calls APIs on request, returning the result in chat.
+- Runs scheduled reports: executes a data query or an API call on a schedule and sends the report daily or at a set time; also sends emails and collects information from people when needed.
 
 **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source) | Node.js, TypeScript, Python**
 - Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
