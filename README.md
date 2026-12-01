@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=ffffff&height=180&section=header&text=Shivam%20Kumar&fontSize=70&fontColor=2F7D7A&animation=fadeIn&fontAlignY=40" />
 
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=2F7D7A&center=true&vCenter=true&width=600&lines=Senior+Software+Engineer;Mobile+%26+Backend+Systems;Senior+AI+Engineer+%7C+Agentic+AI+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+LLM+Platforms+%C2%B7+Python;Exploring+AI-Integrated+Engineering;Building+the+Future+with+RAG+%26+LLMs" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=2F7D7A&center=true&vCenter=true&width=600&lines=Senior+AI+Engineer+%7C+Agentic+AI+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+LLM+Platforms+%C2%B7+Python;Exploring+AI-Integrated;Mobile+%26+Backend+Systems" alt="Typing SVG" />
   </p>
 
   <p>
