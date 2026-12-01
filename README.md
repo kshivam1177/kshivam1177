@@ -87,6 +87,20 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 ---
 
 
+### ⭐ Featured / Highlights
+
+| Project | What it is | Impact |
+| --- | --- | --- |
+| **AI - Clever Owl** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
+| **ReviewFox** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
+| **AndroidBuildMCP** | Open-source MCP server for Android | 58 tools across 11 workflows |
+| **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
+| **Notification & Campaign Platform** (Xeno) | Real-time notification processing | 2–3M notifications/day for 8–10 clients at 90% delivery |
+
+Details for each are in Personal Projects, Work Experience, and Open Source below.
+
+---
+
 ### 💼 Work Experience
 
 **Contract & Freelance — Jun 2026 – Oct 2026**
@@ -118,20 +132,6 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 ---
 
-
-### ⭐ Featured / Highlights
-
-| Project | What it is | Impact |
-| --- | --- | --- |
-| **AI - Clever Owl** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
-| **ReviewFox** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
-| **AndroidBuildMCP** | Open-source MCP server for Android | 58 tools across 11 workflows |
-| **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
-| **Notification & Campaign Platform** (Xeno) | Real-time notification processing | 2–3M notifications/day for 8–10 clients at 90% delivery |
-
-Details for each are in Personal Projects, Work Experience, and Open Source below.
-
----
 
 ### 🧑‍💻 Personal Projects
 
