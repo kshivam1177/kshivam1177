@@ -93,7 +93,7 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 | --- | --- | --- |
 | **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/)** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
 | **[ReviewFox](https://ai-review-fox.navnitblister.com/)** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
-| **AndroidBuildMCP** | Open-source MCP server for Android | 58 tools across 11 workflows |
+| **[AndroidMCP-Framwork](https://www.npmjs.com/package/androidmcp-framework)** | Open-source MCP server for Android | 58 tools across 11 workflows |
 | **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
 | **Notification & Campaign Platform** (Xeno) | Real-time notification processing | 2–3M notifications/day for 8–10 clients at 90% delivery |
 
