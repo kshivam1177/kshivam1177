@@ -14,15 +14,17 @@
 
 ---
 
-### 🟢 The AI & Systems Engineering Loop
-
-> *"Engineering is not just about building features; it's about architecting systems that learn and adapt."*
+### 📋 Overview
 
 Senior Engineer with **9+ years** of expertise in architecting high-scale mobile ecosystems and robust distributed backends. My current focus is the intersection of **Deterministic Engineering** and **Probabilistic AI**.
 
 **Open to work:** Senior Mobile Engineer · Flutter Engineer III · Senior Software Engineer · Senior AI Engineer · Engineering Manager, Mobile — remote worldwide, open to relocate, immediate / 15 days.
 
 **Selected Impact:** **10+** enterprise apps on my SDKs · **2–3M** notifications/day at **90%** delivery · **330K+** daily active users · **5M+** learners · Deployments **~2 hrs → 20–30 min** across ~30 servers · Feature delivery **50%+ faster** · Client integration **1 week → 1–2 days**
+
+### 🟢 The AI & Systems Engineering Loop
+
+> *"Engineering is not just about building features; it's about architecting systems that learn and adapt."*
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshivam1177&layout=compact&hide_border=true&title_color=0e75b6&icon_color=0e75b6&text_color=586069&bg_color=ffffff00" width="45%" />
