@@ -53,7 +53,7 @@ Engineering manager for mobile with 9+ years building large-scale mobile and bac
 - Built Android features — service booking, comparison workflows, and asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
-- **[AI RAG Assistant](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
+- **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
 - **[AndroidMCP-Framwork](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
