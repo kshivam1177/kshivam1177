@@ -91,8 +91,8 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 | Project | What it is | Impact |
 | --- | --- | --- |
-| **AI - Clever Owl** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
-| **ReviewFox** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
+| **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/)** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
+| **[ReviewFox](https://ai-review-fox.navnitblister.com/)** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
 | **AndroidBuildMCP** | Open-source MCP server for Android | 58 tools across 11 workflows |
 | **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
 | **Notification & Campaign Platform** (Xeno) | Real-time notification processing | 2–3M notifications/day for 8–10 clients at 90% delivery |
@@ -109,10 +109,12 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
   - Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
   - Led 2–3 developers on architecture, standards and reviews.
 - **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
+  - Apps: [Savera Staff (Google Play)](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) · [Savera Furniture (Google Play)](https://play.google.com/store/apps/details?id=com.pgi.savera_storewell&hl=en_IN) · [Savera Furniture (App Store)](https://apps.apple.com/in/app/savera-furniture/id1494152302)
 
 **Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
 *Senior Software Engineer – Mobile Platform & Backend Systems*
 - SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
+- SDKs: [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) · [Web](https://www.npmjs.com/package/xeno-sdk-web) · [Flutter](https://pub.dev/packages/xeno_flutter) · iOS (XenoIos) · React Native (react-native-xeno)
 - Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
 - Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
 - Mentored 2–3 engineers; led design discussions and code reviews.
@@ -123,12 +125,14 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 - Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
 - GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
 - Short-form video, gamification, autoplay and media playback to 5M+ users.
+- SpeakX app: [Google Play](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [App Store](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 
 **CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
 *Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
 - Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
 - Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
 - Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
+- CBO SFA app: [Google Play](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [App Store](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 
 **Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
 *Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
@@ -148,7 +152,8 @@ A high-performance retrieval-augmented generation system designed for context-aw
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-<i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a>.</i>
+<i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a>.</i><br />
+<i>Live: <a href="https://ai-clever-owl.navnitblister.com/">ai-clever-owl.navnitblister.com</a></i>
 </details>
 
 
@@ -165,6 +170,7 @@ Automated first-pass code review, with no human trigger.
   <li><b>Triage-ready:</b> three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.</li>
   <li><b>Low cost, on-policy:</b> provider-agnostic LLM engine with a free-tier path (Groq), per-repo guardrails, and a knowledge base of past review replies with memory maintenance.</li>
 </ul>
+<i>Live: <a href="https://ai-review-fox.navnitblister.com/">ai-review-fox.navnitblister.com</a></i>
 </details>
 
 <details>
