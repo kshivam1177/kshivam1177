@@ -174,12 +174,11 @@ Automated first-pass code review, with no human trigger.
 </details>
 
 <details>
-<summary><b>🎙️ Voice AI Agent</b> — <i>Real-time Conversational Flow — in design</i></summary>
+<summary><b>🎙️ Voice AI Agent</b> — <i>Real-time Conversational Flow — in design</i> | <a href="https://github.com/kshivam1177/ai-voice-agent">Repo</a></summary>
 <br />
 
 Voice agent for college admission enquiries, designed on Pipecat with Plivo calling. Inbound admission enquiry first, then outbound follow-up. Design stage — not yet shipped as a product.
 <br />
-<b>Voice AI Agent</b> | <a href="https://github.com/kshivam1177/ai-voice-agent">Repo Link</a>
 </details>
 
 <details>
