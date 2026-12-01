@@ -24,25 +24,25 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 - Led and guided 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment support) → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
 
 **Savera Storewell (Freelance) — Jun 2026**
-- Built Savera Staff — relationship-manager login and live tracking with a multi-level employee management hierarchy — plus a Next.js admin backend → one app and admin console covering the full staff hierarchy.
+- Built [Savera Staff](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) — relationship-manager login and live tracking with a multi-level employee management hierarchy — plus a Next.js admin backend → one app and admin console covering the full staff hierarchy.
 
 ### Xeno Private Limited, New Delhi (Remote) — Sep 2023 – Jan 2026
 **Senior Software Engineer – Mobile Platform & Backend Systems**
-- Led architecture and delivery of the Android SDK — alongside iOS, Flutter, and React Native counterparts — adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
+- Led architecture and delivery of the [Android SDK](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) — alongside iOS, [Flutter](https://pub.dev/packages/xeno_flutter), and React Native counterparts — adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
 - Architected reusable mobile platform components and SDK capabilities, improving integration consistency, developer experience, and maintainability across multiple client applications.
 - Engineered SDK reliability (retries, offline queue, crash safety) and performance (startup, battery, network use), and built the CI/CD pipeline that builds and publishes the SDKs → versioned releases with changelogs, backed by integration docs, sample apps, and direct support for client engineers.
 - Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ, and AWS → 2–3M notifications a day for 8–10 clients at a 90% delivery rate.
 - Reviewed pull requests and led technical design discussions for a team of 2–3 engineers, driving Android engineering best practices and code quality across the platform.
 
 ### IvyPods Technologies (Yellow Class), Gurugram (On-site) — Oct 2021 – Aug 2023
-**Senior Software Engineer – Mobile Product Engineering | SpeakX (Android & iOS)**
+**Senior Software Engineer – Mobile Product Engineering | SpeakX (Android & iOS)** | [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [iOS](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 - Led and mentored 6 engineers, maintaining a weekly release cycle across Android and iOS platforms.
 - Owned technical roadmap, architecture decisions, feature planning, and engineering quality across mobile platform initiatives.
 - Architected a backend-driven dynamic UI system using reusable JSON rendering components, cutting feature delivery time by 50%+ without requiring app store releases.
 - Built scalable learning experiences including short-form video, gamification, autoplay workflows, and media playback for 5M+ users.
 
 ### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
-**Senior Software Engineer – Mobile Platform Engineering | CBO SFA (Android & iOS) — Jan 2020 – Sep 2021 (On-site)**
+**Senior Software Engineer – Mobile Platform Engineering | CBO SFA (Android & iOS) — Jan 2020 – Sep 2021 (On-site)** | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 - Owned architecture for CBO SFA's native Android codebase (330K+ daily active users, field enterprise app) before leading its migration to Flutter, completing in under 6 months with gains in release velocity and crash stability.
 - Architected a backend-driven mobile platform — GPS-based background location tracking, multimedia presentations, and runtime validations — powering field operations for 330K+ users daily.
 - Delivered production-ready features including push notifications, payment integration, CI/CD pipelines, and performance monitoring using GitHub Actions, Xcode Cloud, and New Relic.
@@ -57,8 +57,8 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 - Improved application performance and collaborated in Agile teams using Jira and Git.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
-- **AndroidBuildMCP (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
-- **AI RAG Assistant — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
+- **[AndroidBuildMCP](https://github.com/kshivam1177/android-mcp-framwork) (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
+- **[AI RAG Assistant](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 

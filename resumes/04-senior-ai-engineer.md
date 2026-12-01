@@ -5,7 +5,7 @@ New Delhi, India (open to remote) | +91-7065233064 | kshivam1177@gmail.com | lin
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 AI engineer who ships agents and RAG systems to production and has the platform depth to keep them running. 9+ years building at scale: apps for 330K+ daily users and 5M+ learners, a notification platform sending 2–3 million messages a day. Recently built and deployed an AI pull-request review agent, a RAG chat agent and an open-source MCP server with 58 tools, and cut a 30+ server release process from 3–4 hours to 20–30 minutes. AI-native every day with Claude Code, Codex, Antigravity and GitHub Copilot (custom skills, sub-agents, MCP servers, hooks).
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 3–4 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | [ReviewFox](https://ai-review-fox.navnitblister.com/), deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 3–4 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Agentic AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features
@@ -17,7 +17,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama)
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">AI Projects</h2>
-**ReviewFox: AI Pull Request Review Agent | GitHub Actions, REST API, LLM (Groq free tier) | Deployed**
+**ReviewFox: AI Pull Request Review Agent | GitHub Actions, REST API, LLM (Groq free tier) | Deployed** | [Live](https://ai-review-fox.navnitblister.com/)
 - Automated first-pass code review: the agent posts inline GitHub comments on architecture, naming, and each repo's own guidelines, with no human trigger.
 - Zero-touch: a GitHub Actions workflow calls one REST endpoint on PR creation; review and comment posting run fully in the backend.
 - Triage-ready output: three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.
@@ -26,7 +26,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Gave a company a chat agent that answers from its own data, with a Python backend and a Next.js chat UI.
 - Kept answers grounded: ingestion pipelines turn PDFs, documents, CSVs, API specs and database schemas into embeddings and vector search, with retrieval orchestration, conversational memory and configurable LLM providers.
 
-**AndroidBuildMCP (open source) | Node.js, TypeScript, Python**
+**[AndroidBuildMCP](https://github.com/kshivam1177/android-mcp-framwork) (open source) | Node.js, TypeScript, Python**
 - Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
 
 **Deployment Manager: Release Automation for 30+ Multi-Tenant Servers | GitHub Actions, self-hosted runners, Bash**
@@ -41,23 +41,23 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Brought AI and automation to field users: shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
 
 **Savera Storewell (Freelance) — Jun 2026**
-- Delivered Savera Staff, an app that tracks relationship managers across a multi-level hierarchy and lets production staff log in with their own credentials, with a Next.js admin backend.
+- Delivered [Savera Staff](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN), an app that tracks relationship managers across a multi-level hierarchy and lets production staff log in with their own credentials, with a Next.js admin backend.
 
 ### Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026
 **Senior Software Engineer, Mobile Platform & Backend Systems**
-- Cut client SDK integration time from 1 week to 1–2 days by leading SDKs built from scratch for Android, iOS, React Native, Flutter and web, adopted by 10+ enterprise apps.
+- Cut client SDK integration time from 1 week to 1–2 days by leading SDKs built from scratch for [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0), iOS, React Native, [Flutter](https://pub.dev/packages/xeno_flutter) and [web](https://www.npmjs.com/package/xeno-sdk-web), adopted by 10+ enterprise apps.
 - Delivered 2–3 million notifications a day for 8–10 clients at a 90% delivery rate by architecting the campaign platform on Kubernetes, Docker, Redis, RabbitMQ and AWS.
 - Gave clients visibility into data sync with webhook products, customer data reconciliation, a sent-vs-received events dashboard, reports and mismatch alerts.
 - Grew a team of 2–3 engineers through mentoring, design discussions and code reviews.
 
 ### IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023
-**Senior Software Engineer, Mobile Product Engineering | SpeakX**
+**Senior Software Engineer, Mobile Product Engineering | SpeakX** | [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [iOS](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 - Cut feature delivery time by 50%+ and removed the wait for app store releases with a backend-driven dynamic UI built on reusable JSON rendering components.
 - Personalised learning for 5M+ users with GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends.
 - Held a weekly release cycle for 6 engineers while owning the roadmap, architecture and quality.
 
 ### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
-**Senior Software Engineer, Mobile Platform Engineering | CBO SFA (Promoted)**
+**Senior Software Engineer, Mobile Platform Engineering | CBO SFA (Promoted)** | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 - Moved a field app with 330K+ daily active users from Android to Flutter in under 6 months, improving release velocity, crash stability and code reuse.
 - Kept field teams productive without connectivity with an offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations and runtime validations.
 - Earlier as Software Engineer (CBO SFA & HairFact): migrated native Android to Flutter and built payments, push, Firebase, crash reporting and ERP integrations.
