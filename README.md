@@ -121,7 +121,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 - Mentored 2–3 engineers; led design discussions and code reviews.
 
 **IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
-*Senior Software Engineer – Mobile Product Engineering | SpeakX* | - SpeakX app: [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [Ios](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
+*Senior Software Engineer – Mobile Product Engineering | SpeakX* | [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [Ios](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 - Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
 - Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
 - GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
