@@ -5,7 +5,7 @@ New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshi
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Senior Software Engineer with 9+ years building mobile platforms, backend systems, and AI-assisted products end to end — and measuring the results: SDKs adopted by 10+ enterprise apps, 2–3M notifications a day at 90% delivery, deployments cut from hours to minutes, and apps serving 330K+ daily users and 5M+ learners. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments ~2 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments 3–4 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Mobile & SDKs:** Flutter, Dart, Android (Kotlin), iOS (Swift), React Native, platform channels, cross-platform SDK development, offline-first sync, SQLite, Hive, Java, RxJava
@@ -18,7 +18,7 @@ Senior Software Engineer with 9+ years building mobile platforms, backend system
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
-- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers and all clients fell from 1.5–2 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
+- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers and all clients fell from 3–4 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
 - Led and guided 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment support) → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
 
 **Savera Storewell (Freelance) — Jun 2026**

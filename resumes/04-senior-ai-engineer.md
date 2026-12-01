@@ -5,7 +5,7 @@ New Delhi, India (open to remote) | +91-7065233064 | kshivam1177@gmail.com | lin
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 AI engineer who ships agents and RAG systems to production and has the platform depth to keep them running. 9+ years building at scale: apps for 330K+ daily users and 5M+ learners, a notification platform sending 2–3 million messages a day. Recently built and deployed an AI pull-request review agent, a RAG chat agent and an open-source MCP server with 58 tools, and cut a 30+ server release process from 2 hours to 20–30 minutes. AI-native every day with Claude Code, Codex, Antigravity and GitHub Copilot (custom skills, sub-agents, MCP servers, hooks).
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 1.5–2 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 3–4 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Agentic AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features
@@ -30,14 +30,14 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
 
 **Deployment Manager: Release Automation for 30+ Multi-Tenant Servers | GitHub Actions, self-hosted runners, Bash**
-- Cut full web and API deployments from 1.5–2 hours to 20–30 minutes with one person monitoring, replacing manual builds and Azure Pipelines with one centralised pipeline (some servers host around 100 companies each).
+- Cut full web and API deployments from 3–4 hours to 20–30 minutes with one person monitoring, replacing manual builds and Azure Pipelines with one centralised pipeline (some servers host around 100 companies each).
 - Made rollouts safe at scale: deploy to one server or all by company code, in parallel batches, skipping offline servers, isolating failures and sending one summary email.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
-- Cut web and API release time from 1.5–2 hours to 20–30 minutes across 30+ servers as the sole owner of the GitHub Actions pipeline (see Deployment Manager).
+- Cut web and API release time from 3–4 hours to 20–30 minutes across 30+ servers as the sole owner of the GitHub Actions pipeline (see Deployment Manager).
 - Brought AI and automation to field users: shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
 
 **Savera Storewell (Freelance) — Jun 2026**

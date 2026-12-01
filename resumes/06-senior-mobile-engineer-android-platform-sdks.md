@@ -5,7 +5,7 @@ New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshi
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Senior Android engineer with 9+ years of mobile engineering experience across native Android/Kotlin, iOS, and cross-platform architecture — shipping to 330K+ daily active users and 5M+ learners. Owns features end-to-end with Product and Design, from Android UI/UX through backend services and release reliability, and has led engineering teams through fast, high-quality release cycles. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> Android SDK adopted by 10+ enterprise apps, integration 1 week → 1–2 days | 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 2–3M notifications/day at 90% delivery | Deployments ~2 hrs → 20–30 min across ~30 servers
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> Android SDK adopted by 10+ enterprise apps, integration 1 week → 1–2 days | 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 2–3M notifications/day at 90% delivery | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Android:** Kotlin, Android SDK, Coroutines, Kotlin Flow, Dagger 2, MVVM, Clean Architecture, SQLite, JUnit
@@ -20,7 +20,7 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
-- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers and all clients fell from 1.5–2 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
+- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers and all clients fell from 3–4 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
 - Led and guided 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment support) → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
 
 **Savera Storewell (Freelance) — Jun 2026**

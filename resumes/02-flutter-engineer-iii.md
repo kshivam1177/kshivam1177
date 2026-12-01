@@ -5,7 +5,7 @@ New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshi
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at scale — 330K+ daily active users, 5M+ learners, cross-platform SDKs across 10+ apps. Deep expertise in Flutter architecture, widget lifecycle, state management (Bloc, Provider, Riverpod, GetX), performance profiling, and shared mobile tooling. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs | Feature delivery 50%+ faster with backend-driven UI | Deployments ~2 hrs → 20–30 min across ~30 servers
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs | Feature delivery 50%+ faster with backend-driven UI | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Flutter & Dart:** Flutter, Dart, Bloc, Provider, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, widget lifecycle, performance profiling, Flutter plugin development, unit and widget testing
@@ -21,7 +21,7 @@ Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at sc
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
 - Led and guided 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment support) → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
-- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers fell from 1.5–2 hours to 20–30 minutes.
+- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers fell from 3–4 hours to 20–30 minutes.
 
 **Savera Storewell (Freelance) — Jun 2026**
 - Built Savera Staff in Flutter — relationship-manager login and live tracking with a multi-level employee management hierarchy — plus a Next.js admin backend → one app and admin console covering the full staff hierarchy.

@@ -20,7 +20,7 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 **Open to work:** Senior Mobile Engineer · Flutter Engineer III · Senior Software Engineer · Senior AI Engineer · Engineering Manager, Mobile — remote worldwide, open to relocate, immediate / 15 days.
 
-**Selected Impact:** **10+** enterprise apps on my SDKs · **2–3M** notifications/day at **90%** delivery · **330K+** daily active users · **5M+** learners · Deployments **~2 hrs → 20–30 min** across ~30 servers · Feature delivery **50%+ faster** · Client integration **1 week → 1–2 days**
+**Selected Impact:** **10+** enterprise apps on my SDKs · **2–3M** notifications/day at **90%** delivery · **330K+** daily active users · **5M+** learners · Deployments **3–4 hrs → 20–30 min** across ~30 servers · Feature delivery **50%+ faster** · Client integration **1 week → 1–2 days**
 
 ### 🟢 The AI & Systems Engineering Loop
 
@@ -104,7 +104,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 ### 💼 Work Experience
 
 **Contract & Freelance — Jun 2026 – Oct 2026**
-- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 1.5–2 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
+- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 3–4 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
 - **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
 
 **Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**

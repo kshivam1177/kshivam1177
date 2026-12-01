@@ -5,7 +5,7 @@ New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshi
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Engineering manager for mobile with 9+ years building large-scale mobile and backend platforms across Android, iOS, Flutter, and distributed systems — and leading the teams that shipped them. Led teams of up to 6 engineers on weekly release cycles, owning the technical roadmap, architecture, and engineering quality. Measurable outcomes: SDKs adopted by 10+ enterprise apps, a notification platform at 2–3M messages a day, apps serving 330K+ daily users and 5M+ learners, deployments cut from ~2 hours to 20–30 minutes. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> Led teams of up to 6 engineers | Weekly release cycle for SpeakX (5M+ users) | 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | Feature delivery 50%+ faster | Deployments ~2 hrs → 20–30 min across ~30 servers
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> Led teams of up to 6 engineers | Weekly release cycle for SpeakX (5M+ users) | 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | Feature delivery 50%+ faster | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Leadership:** Team mentoring (teams up to 6), technical roadmap ownership, technical design reviews, code reviews, release ownership, engineering quality, cross-functional collaboration
@@ -19,7 +19,7 @@ Engineering manager for mobile with 9+ years building large-scale mobile and bac
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
 - Led and guided 2–3 developers on the offline-first Flutter app — setting architecture, standards, and reviews and supporting web deployment → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
-- As sole owner of the GitHub Actions pipeline, replaced manual builds and Azure Pipelines with one centralised pipeline → deployment across ~30 servers and all clients fell from 1.5–2 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
+- As sole owner of the GitHub Actions pipeline, replaced manual builds and Azure Pipelines with one centralised pipeline → deployment across ~30 servers and all clients fell from 3–4 hours to 20–30 minutes, with one person monitoring passively and engineers notified on completion.
 
 **Savera Storewell (Freelance) — Jun 2026**
 - Built Savera Staff — relationship-manager login and live tracking with a multi-level employee management hierarchy — plus a Next.js admin backend → one app and admin console covering the full staff hierarchy.
