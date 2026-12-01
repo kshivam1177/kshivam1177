@@ -1,20 +1,20 @@
-# Shivam Kumar
+<h1 style="color:#2E7D32;">Shivam Kumar</h1>
 **Senior Software Engineer | Mobile & Backend · GenAI**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
-## Summary
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Senior Software Engineer with 9+ years building mobile platforms, backend systems, and AI-assisted products end to end — and measuring the results: SDKs adopted by 10+ enterprise apps, 2–3M notifications a day at 90% delivery, deployments cut from hours to minutes, and apps serving 330K+ daily users and 5M+ learners. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-**Selected Impact:** 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments ~2 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments ~2 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
 
-## Core Skills
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Mobile & SDKs:** Flutter, Dart, Android (Kotlin), iOS (Swift), React Native, platform channels, cross-platform SDK development, offline-first sync, SQLite, Hive, Java, RxJava
 - **Backend & Cloud:** Python, FastAPI, Node.js/TypeScript, Spring Boot, REST, GraphQL, MySQL, Redis, RabbitMQ, AWS, Docker, Kubernetes, Google Cloud Platform (GCP)
 - **AI-Native:** Claude Code, Antigravity, Codex, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, RAG, LLM applications, AI agents
 - **Architecture & Delivery:** System design, distributed systems, Clean Architecture, MVVM, SOLID, event-driven services, GitHub Actions CI/CD, Fastlane, Xcode Cloud, Jenkins, Firebase, New Relic
 - **Leadership:** Team mentoring (teams up to 6), technical design reviews, code reviews, release ownership
 
-## Experience
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
@@ -52,11 +52,11 @@ Senior Software Engineer with 9+ years building mobile platforms, backend system
 **Software Engineer – Android Engineering | Delhi Ford**
 - Built Android features — service booking, comparison workflows, and asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
-## Projects
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
 - **AI RAG Assistant — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
 - **AndroidBuildMCP (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
-## Education
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

@@ -1,13 +1,13 @@
-# Shivam Kumar
+<h1 style="color:#2E7D32;">Shivam Kumar</h1>
 **Senior AI Engineer | Agentic AI · RAG · MCP · LLM Platforms · Python**
 New Delhi, India (open to remote) | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
-## Summary
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 AI engineer who ships agents and RAG systems to production and has the platform depth to keep them running. 9+ years building at scale: apps for 330K+ daily users and 5M+ learners, a notification platform sending 2–3 million messages a day. Recently built and deployed an AI pull-request review agent, a RAG chat agent and an open-source MCP server with 58 tools, and cut a 30+ server release process from 2 hours to 20–30 minutes. AI-native every day with Claude Code, Codex, Antigravity and GitHub Copilot (custom skills, sub-agents, MCP servers, hooks).
 
-**Selected Impact:** 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 1.5–2 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 1.5–2 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
 
-## Core Skills
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Agentic AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features
 - **AI-Native Development:** Claude Code, Codex, Antigravity, GitHub Copilot; custom skills, sub-agents, MCP servers, hooks, slash commands, system instructions
 - **Backend & Data:** Python, FastAPI, Node.js, TypeScript, Next.js, REST, GraphQL, MySQL, Redis, RabbitMQ, Spring Boot
@@ -16,7 +16,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - **Engineering:** system design, event-driven services, Clean Architecture, testing, code reviews, mentoring
 - **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama)
 
-## AI Projects
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">AI Projects</h2>
 **ReviewFox: AI Pull Request Review Agent | GitHub Actions, REST API, LLM (Groq free tier) | Deployed**
 - Automated first-pass code review: the agent posts inline GitHub comments on architecture, naming, and each repo's own guidelines, with no human trigger.
 - Zero-touch: a GitHub Actions workflow calls one REST endpoint on PR creation; review and comment posting run fully in the backend.
@@ -33,7 +33,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Cut full web and API deployments from 1.5–2 hours to 20–30 minutes with one person monitoring, replacing manual builds and Azure Pipelines with one centralised pipeline (some servers host around 100 companies each).
 - Made rollouts safe at scale: deploy to one server or all by company code, in parallel batches, skipping offline servers, isolating failures and sending one summary email.
 
-## Experience
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
@@ -65,5 +65,5 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 ### Timble Technologies, New Delhi — Mar 2017 – Sep 2017
 **Software Engineer, Android | Delhi Ford:** built service booking, comparison workflows and background processing.
 
-## Education
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

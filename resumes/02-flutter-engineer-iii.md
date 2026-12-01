@@ -1,13 +1,13 @@
-# Shivam Kumar
+<h1 style="color:#2E7D32;">Shivam Kumar</h1>
 **Flutter Engineer III | Flutter · Architecture · State Management · CI/CD**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
-## Summary
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at scale — 330K+ daily active users, 5M+ learners, cross-platform SDKs across 10+ apps. Deep expertise in Flutter architecture, widget lifecycle, state management (Bloc, Provider, Riverpod, GetX), performance profiling, and shared mobile tooling. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-**Selected Impact:** 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs | Feature delivery 50%+ faster with backend-driven UI | Deployments ~2 hrs → 20–30 min across ~30 servers
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs | Feature delivery 50%+ faster with backend-driven UI | Deployments ~2 hrs → 20–30 min across ~30 servers
 
-## Core Skills
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **Flutter & Dart:** Flutter, Dart, Bloc, Provider, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, widget lifecycle, performance profiling, Flutter plugin development, unit and widget testing
 - **Mobile:** Android (Kotlin), iOS (Swift), React Native, cross-platform SDK development, Java, RxJava, offline-first systems
 - **Architecture:** Clean Architecture, MVVM, design patterns, modular architecture, offline-first sync, event-driven services
@@ -16,7 +16,7 @@ Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at sc
 - **Backend:** Python, FastAPI, Spring Boot, Node.js/TypeScript, REST APIs, GraphQL, MySQL, AWS, Docker, Kubernetes, Redis, RabbitMQ
 - **AI-Native Development:** Claude Code, Antigravity, Codex, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, LLMs, RAG
 
-## Experience
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
@@ -53,11 +53,11 @@ Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at sc
 **Software Engineer – Android Engineering | Delhi Ford**
 - Built Android features — service booking, comparison workflows, and asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
-## Projects
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
 - **AI RAG Assistant — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
 - **AndroidBuildMCP (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
-## Education
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020

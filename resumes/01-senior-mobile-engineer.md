@@ -1,13 +1,13 @@
-# Shivam Kumar
+<h1 style="color:#2E7D32;">Shivam Kumar</h1>
 **Senior Mobile Engineer | Flutter · Architecture · CI/CD · AI-Native Development**
 New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
 
-## Summary
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Senior mobile engineer with 9+ years who leads with measurable outcomes: SDKs adopted by 10+ enterprise apps, a notification platform delivering 2–3M messages a day, and Flutter apps serving 330K+ daily users and 5M+ learners. Has led teams of up to 6 engineers and works AI-native daily (Claude Code, Antigravity, Codex, Copilot — custom skills, sub-agents, MCP servers, hooks). Open to remote roles worldwide; open to relocate.
 
-**Selected Impact:** 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments ~2 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 10+ enterprise apps on my SDKs | 2–3M notifications/day at 90% delivery | 330K+ daily active users | 5M+ learners | Deployments ~2 hrs → 20–30 min across ~30 servers | Feature delivery 50%+ faster
 
-## Core Skills
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
 - **AI-Native Development:** Claude Code, Antigravity, Codex, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, LLMs, RAG
 - **Mobile:** Flutter, Dart, Provider, Bloc, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, Android (Kotlin), iOS (Swift), React Native, cross-platform SDK development, Java, RxJava
 - **CI/CD & Release:** GitHub Actions, self-hosted runners, Azure Pipelines, release artifacts, web and API release automation, Fastlane, Xcode Cloud, Jenkins
@@ -16,7 +16,7 @@ Senior mobile engineer with 9+ years who leads with measurable outcomes: SDKs ad
 - **Architecture:** Clean Architecture, MVVM, offline-first systems, event-driven services
 - **Leadership:** Team mentoring (teams up to 6), technical design reviews, code reviews, release ownership
 
-## Experience
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
@@ -54,11 +54,11 @@ Senior mobile engineer with 9+ years who leads with measurable outcomes: SDKs ad
 **Software Engineer – Android Engineering | Delhi Ford**
 - Built Android features — service booking, comparison workflows, and asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
-## Projects
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
 - **AI RAG Assistant — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a conversational AI retrieval system → contextual document retrieval with response orchestration and conversational memory, integrated into a scalable backend.
 - **AndroidBuildMCP (open source):** built a Node.js/TypeScript MCP server → Android development workflows driven from AI tooling.
 - **Natural-language mobile test automation:** built a framework on uiautomator2 and LLMs → mobile tests specified in natural language.
 - **Video enhancement pipeline:** built a chunking pipeline on FFmpeg and Real-ESRGAN → full-length episodes enhanced automatically, chunk by chunk.
 
-## Education
+<h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Education</h2>
 Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020
