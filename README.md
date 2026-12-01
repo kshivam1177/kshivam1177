@@ -219,7 +219,13 @@ Bachelor of Computer Applications (BCA), Indira Gandhi National Open University 
 
 ### 📫 Contact
 
-New Delhi, India (open to remote worldwide, open to relocate) · kshivam1177@gmail.com · [linkedin.com/in/kshivam1177](https://linkedin.com/in/kshivam1177) · [github.com/kshivam1177](https://github.com/kshivam1177)
+|  |  |
+| --- | --- |
+| 📍 Location | New Delhi, India — open to remote worldwide, open to relocate |
+| 📧 Email | [kshivam1177@gmail.com](mailto:kshivam1177@gmail.com) |
+| 📱 Mobile | [+91-7065233064](tel:+917065233064) |
+| 💼 LinkedIn | [linkedin.com/in/kshivam1177](https://linkedin.com/in/kshivam1177) |
+| 💻 GitHub | [github.com/kshivam1177](https://github.com/kshivam1177) |
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/ashish-shukla/ashish-shukla/master/assets/terminal.gif" width="600" />
