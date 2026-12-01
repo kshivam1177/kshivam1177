@@ -13,6 +13,15 @@
 </div>
 
 ---
+
+### 📋 Overview
+
+Senior Engineer with **9+ years** of expertise in architecting high-scale mobile ecosystems and robust distributed backends. My current focus is the intersection of **Deterministic Engineering** and **Probabilistic AI**.
+
+**Open to work:** Senior Mobile Engineer · Flutter Engineer III · Senior Software Engineer · Senior AI Engineer · Engineering Manager, Mobile — remote worldwide, open to relocate, immediate / 15 days.
+
+**Selected Impact:** **10+** enterprise apps on my SDKs · **2–3M** notifications/day at **90%** delivery · **330K+** daily active users · **5M+** learners · Deployments **~2 hrs → 20–30 min** across ~30 servers · Feature delivery **50%+ faster** · Client integration **1 week → 1–2 days**
+
 ### 🟢 The AI & Systems Engineering Loop
 
 > *"Engineering is not just about building features; it's about architecting systems that learn and adapt."*
@@ -24,17 +33,36 @@
 
 ---
 
-### 📋 Overview
+### 💼 Work Experience
 
-Senior Engineer with **9+ years** of expertise in architecting high-scale mobile ecosystems and robust distributed backends. My current focus is the intersection of **Deterministic Engineering** and **Probabilistic AI**.
+**Contract & Freelance — Jun 2026 – Oct 2026**
+- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 1.5–2 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
+- **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
 
-**Open to work:** Senior Mobile Engineer · Flutter Engineer III · Senior Software Engineer · Senior AI Engineer · Engineering Manager, Mobile — remote worldwide, open to relocate, immediate / 15 days.
+**Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
+*Senior Software Engineer – Mobile Platform & Backend Systems*
+- SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
+- Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
+- Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
+- Mentored 2–3 engineers; led design discussions and code reviews.
 
-**Selected Impact:** **10+** enterprise apps on my SDKs · **2–3M** notifications/day at **90%** delivery · **330K+** daily active users · **5M+** learners · Deployments **~2 hrs → 20–30 min** across ~30 servers · Feature delivery **50%+ faster** · Client integration **1 week → 1–2 days**
+**IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
+*Senior Software Engineer – Mobile Product Engineering | SpeakX*
+- Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
+- Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
+- GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
+- Short-form video, gamification, autoplay and media playback to 5M+ users.
 
+**CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
+*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
+- Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
+- Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
+- Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
+
+**Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
+*Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
 
 ---
-
 
 
 ### 🛠️ Core Stack Matrix
@@ -80,11 +108,18 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
   </table>
 </div>
 
-**Full skills:** Flutter, Dart, Provider, Bloc, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, Android (Kotlin), iOS (Swift), React Native, cross-platform SDK development, Java, RxJava · Python, FastAPI, Node.js/TypeScript, Next.js, Spring Boot, REST, GraphQL, MySQL, Redis, RabbitMQ · AWS, Docker, Kubernetes, GitHub Actions (self-hosted runners), CI/CD, Azure Pipelines, Jenkins, Fastlane, Xcode Cloud · Firebase / FCM, Crashlytics, New Relic · Clean Architecture, MVVM, SOLID, offline-first systems, event-driven services, system design, distributed systems · Agentic AI & LLM: agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features · AI-native development: Claude Code, Codex, Antigravity, GitHub Copilot — custom skills, sub-agents, MCP servers, hooks, slash commands, system instructions · Testing, code reviews, mentoring, release ownership.
+**Skills by area:**
 
-**Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama), Kubernetes.
-
-**Exploring:** self-improving agents (autonomous loops for code optimisation) · Edge AI (lightweight LLMs on mobile, offline intelligence) · Graph-RAG (structured knowledge graphs beyond vector similarity).
+- **Mobile:** Flutter, Dart, Provider, Bloc, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, Android (Kotlin), iOS (Swift), React Native, cross-platform SDK development, Java, RxJava
+- **Backend:** Python, FastAPI, Node.js/TypeScript, Next.js, Spring Boot, REST, GraphQL, MySQL, Redis, RabbitMQ
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, Google Cloud Platform (GCP), GitHub Actions (self-hosted runners), CI/CD, Azure Pipelines, Jenkins, Fastlane, Xcode Cloud
+- **Architecture:** Clean Architecture, MVVM, SOLID, offline-first systems, event-driven services, system design, distributed systems
+- **AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features
+- **AI-Native Development:** Claude Code, Codex, Antigravity, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, slash commands, system instructions
+- **Quality & Monitoring:** unit and widget testing, code reviews, Firebase / FCM, Crashlytics, New Relic
+- **Leadership:** team mentoring, technical design reviews, code reviews, release ownership
+- **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama), Kubernetes
+- **Exploring:** self-improving agents (autonomous loops for code optimisation), Edge AI (lightweight LLMs on mobile, offline intelligence), Graph-RAG (structured knowledge graphs beyond vector similarity)
 
 ---
 
@@ -170,36 +205,6 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
 
 ---
 
-### 💼 Work Experience
-
-**Contract & Freelance — Jun 2026 – Oct 2026**
-- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 1.5–2 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
-- **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
-
-**Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
-*Senior Software Engineer – Mobile Platform & Backend Systems*
-- SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
-- Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
-- Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
-- Mentored 2–3 engineers; led design discussions and code reviews.
-
-**IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
-*Senior Software Engineer – Mobile Product Engineering | SpeakX*
-- Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
-- Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
-- GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
-- Short-form video, gamification, autoplay and media playback to 5M+ users.
-
-**CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
-*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
-- Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
-- Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
-- Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
-
-**Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
-*Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
-
----
 
 ### 🎓 Education
 
