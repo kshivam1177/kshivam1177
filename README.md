@@ -154,8 +154,7 @@ A single-tenant AI assistant that answers questions from a company's own documen
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-<b>AI - Clever Owl</b> | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo Link</a><br />
-<i>Live: <a href="https://ai-clever-owl.navnitblister.com/">ai-clever-owl.navnitblister.com</a></i>
+🧠 <b>AI - Clever Owl</b> — Single-Tenant AI Assistant | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo</a> | <a href="https://ai-clever-owl.navnitblister.com/">Live</a>
 </details>
 
 
@@ -172,8 +171,7 @@ Automated first-pass code review, with no human trigger.
   <li><b>Triage-ready:</b> three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.</li>
   <li><b>Low cost, on-policy:</b> provider-agnostic LLM engine with a free-tier path (Groq), per-repo guardrails, and a knowledge base of past review replies with memory maintenance.</li>
 </ul>
-<i>Live: <a href="https://ai-review-fox.navnitblister.com/">ai-review-fox.navnitblister.com</a></i><br />
-<b>ReviewFox</b> | <a href="https://github.com/kshivam1177/ai-review-fox">Repo Link</a>
+🦊 <b>ReviewFox</b> — AI Pull Request Review Agent | <a href="https://github.com/kshivam1177/ai-review-fox">Repo</a> | <a href="https://ai-review-fox.navnitblister.com/">Live</a>
 </details>
 
 <details>
