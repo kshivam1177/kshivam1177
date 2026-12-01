@@ -5,54 +5,54 @@ New Delhi, India | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshi
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Summary</h2>
 Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at scale — 330K+ daily active users, 5M+ learners, cross-platform SDKs across 10+ apps. Deep expertise in Flutter architecture, widget lifecycle, state management (Bloc, Provider, Riverpod, GetX), performance profiling, and shared mobile tooling. Works AI-native daily with Claude Code, Antigravity, Codex, and GitHub Copilot. Open to remote roles worldwide; open to relocate.
 
-<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs | Feature delivery 50%+ faster with backend-driven UI | Deployments 3–4 hrs → 20–30 min across ~30 servers
+<span style="color:#2E7D32;"><b>Selected Impact:</b></span> 330K+ daily active users, migrated Android → Flutter in under 6 months | 5M+ learners | 10+ enterprise apps on my SDKs<br />Feature delivery 50%+ faster with backend-driven UI | Deployments 3–4 hrs → 20–30 min across ~30 servers
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Core Skills</h2>
-- **Flutter & Dart:** Flutter, Dart, Bloc, Provider, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, widget lifecycle, performance profiling, Flutter plugin development, unit and widget testing
-- **Mobile:** Android (Kotlin), iOS (Swift), React Native, cross-platform SDK development, Java, RxJava, offline-first systems
-- **Architecture:** Clean Architecture, MVVM, design patterns, modular architecture, offline-first sync, event-driven services
+- **Flutter & Dart:** Flutter, Dart, Bloc, Provider, Riverpod, GetX, platform channels, Isolates, SQLite, Hive, widget lifecycle, performance profiling, unit and widget testing
+- **Mobile:** Android (Kotlin), iOS (Swift), React Native, cross-platform SDKs, offline-first systems
+- **Architecture:** Clean Architecture, MVVM, modular architecture, event-driven services
 - **Mobile Services:** Firebase, Firebase Crashlytics, push notifications, deep linking, New Relic
-- **DevOps & Release:** GitHub Actions, Fastlane, Xcode Cloud, Jenkins, CI/CD, build systems, self-hosted runners
-- **Backend:** Python, FastAPI, Spring Boot, Node.js/TypeScript, REST APIs, GraphQL, MySQL, AWS, Docker, Kubernetes, Redis, RabbitMQ
+- **DevOps & Release:** GitHub Actions, Fastlane, Xcode Cloud, CI/CD, self-hosted runners
+- **Backend:** Python, FastAPI, Spring Boot, Node.js/TypeScript, REST APIs, AWS, Docker, Kubernetes
 - **AI-Native Development:** Claude Code, Antigravity, Codex, GitHub Copilot, custom skills, sub-agents, MCP servers, hooks, LLMs, RAG
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Experience</h2>
 
 ### Contract & Freelance — Jun 2026 – Oct 2026
 **CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
-- Led and guided 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment support) → shipped a RAG chatbot, scan-based sales upload, and face-scan attendance.
-- Replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline for web and API releases → deployment across ~30 servers fell from 3–4 hours to 20–30 minutes.
+- Led 2–3 developers on the offline-first Flutter app (architecture, standards, reviews, web deployment) → shipped a RAG chatbot, scan-based sales upload and face-scan attendance.
+- Built one centralised GitHub Actions pipeline for web and API releases, replacing manual builds and Azure Pipelines → deployments across ~30 servers fell from 3–4 hours to 20–30 minutes.
 
 **Savera Storewell (Freelance) — Jun 2026**
-- Built [Savera Staff](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) in Flutter — relationship-manager login and live tracking with a multi-level employee management hierarchy — plus a Next.js admin backend → one app and admin console covering the full staff hierarchy.
+- Built [Savera Staff](https://play.google.com/store/apps/details?id=com.palang.savera_rm&hl=en_IN) in Flutter (relationship-manager login, live tracking, multi-level employee hierarchy) plus a Next.js admin backend → one app and console covering the full staff hierarchy.
 
 ### Xeno Private Limited, New Delhi (Remote) — Sep 2023 – Jan 2026
-**Senior Software Engineer – Mobile Platform & Backend Systems**
+*Senior Software Engineer – Mobile Platform & Backend Systems*
 - Built cross-platform SDKs from scratch for [Flutter](https://pub.dev/packages/xeno_flutter), [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) (native), iOS (native), React Native, and [web](https://www.npmjs.com/package/xeno-sdk-web) → adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
 - SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
-- Engineered SDK reliability (retries, offline queue, crash safety) and performance (startup, battery, network use), and built the CI/CD pipeline that builds and publishes the SDKs → versioned releases with changelogs, backed by integration docs, sample apps, and direct support for client engineers.
+- Engineered SDK reliability (retries, offline queue, crash safety) and performance (startup, battery, network), and built the CI/CD pipeline that publishes the SDKs → versioned releases with changelogs, docs, sample apps and direct support for client engineers.
 - Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ, and AWS → 2–3M notifications a day for 8–10 clients at a 90% delivery rate.
 - Mentored 2–3 engineers; led technical design discussions and code reviews across the platform team.
 
 ### IvyPods Technologies (Yellow Class), Gurugram (On-site) — Oct 2021 – Aug 2023
-**Senior Software Engineer – Mobile Product Engineering | SpeakX (Android & iOS)** | [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [iOS](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
-- Architected a backend-driven dynamic UI system using reusable JSON rendering components → feature delivery time cut by 50%+, with no app-store releases needed.
-- Led and mentored 6 engineers on a weekly release cycle, owning the technical roadmap, architecture, and engineering quality → a 6-engineer team shipping SpeakX on Android & iOS every week.
-- Built backend services for user management and push notifications, plus GenAI-powered English exercise generation and audio pronunciation evaluation APIs → personalised feedback for learners at scale.
-- Built short-form video, gamification, autoplay workflows, and media playback → a learning experience that reached 5M+ users.
+*Senior Software Engineer – Mobile Product Engineering | SpeakX (Android & iOS)* | [Android](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [iOS](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
+- Architected a backend-driven dynamic UI system with reusable JSON rendering components → feature delivery 50%+ faster, with no app-store releases needed.
+- Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality → SpeakX shipped on Android & iOS every week.
+- Built user management and push backends, plus GenAI English exercise generation and audio pronunciation evaluation APIs → personalised feedback for learners at scale.
+- Built short-form video, gamification, autoplay and media playback → a learning experience that reached 5M+ users.
 
 ### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
-**Senior Software Engineer – Mobile & Platform Systems | CBO SFA (Android & iOS) — Jan 2020 – Sep 2021 (On-site)** | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
-- Led the Android-to-Flutter migration of a field enterprise app → completed in under 6 months for 330K+ daily active users, with gains in release velocity, crash stability, and code reuse.
-- Architected an offline-first, backend-driven platform — SQLite synchronisation, GPS tracking, multimedia presentations, and runtime validations → field operations that keep working without connectivity.
-- Delivered push notifications, payment integration, CI/CD (GitHub Actions, Xcode Cloud), and production monitoring (New Relic) → stable, observable production releases.
+*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (Android & iOS) — Jan 2020 – Sep 2021 (On-site)* | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
+- Led the Android-to-Flutter migration of a field enterprise app → done in under 6 months for 330K+ daily active users, with faster releases, fewer crashes and more code reuse.
+- Architected an offline-first, backend-driven platform (SQLite sync, GPS tracking, multimedia, runtime validations) → field operations that keep working without connectivity.
+- Delivered push notifications, payment integration, CI/CD (GitHub Actions, Xcode Cloud) and production monitoring (New Relic) → stable, observable releases.
 
-**Software Engineer – Mobile Engineering | CBO SFA Native & HairFact (Android & iOS) — Oct 2017 – Dec 2019**
-- Migrated native Android apps to Flutter with modular architecture and state management → shipped payments, push notifications, Firebase chat, crash reporting, and ERP integrations on the unified codebase.
+*Software Engineer – Mobile Engineering | CBO SFA Native & HairFact (Android & iOS) — Oct 2017 – Dec 2019*
+- Migrated native Android apps to Flutter with modular architecture and state management → payments, push notifications, Firebase chat, crash reporting and ERP integrations on one codebase.
 
 ### Timble Technologies Pvt Ltd, New Delhi — Mar 2017 – Sep 2017
-**Software Engineer – Android Engineering | Delhi Ford**
-- Built Android features — service booking, comparison workflows, and asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
+*Software Engineer – Android Engineering | Delhi Ford*
+- Built Android features for service booking and comparison, with asynchronous background processing → booking and comparison flows shipped in the Delhi Ford app.
 
 <h2 style="color:#2E7D32; border-bottom: 2px solid #A5D6A7; padding-bottom: 2px;">Projects</h2>
 - **[AI - Clever Owl](https://ai-clever-owl.navnitblister.com/) — Apr 2026 – Present (FastAPI, OpenAI APIs, vector search, Next.js):** built a single-tenant AI assistant that answers from company documents (PDF, Word, text, Excel), builds and runs database queries for real-time questions, calls APIs on request, and sends scheduled reports.
