@@ -31,6 +31,37 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 ---
 
+### 💼 Work Experience
+
+**Contract & Freelance — Jun 2026 – Oct 2026**
+- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 1.5–2 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
+- **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
+
+**Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
+*Senior Software Engineer – Mobile Platform & Backend Systems*
+- SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
+- Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
+- Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
+- Mentored 2–3 engineers; led design discussions and code reviews.
+
+**IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
+*Senior Software Engineer – Mobile Product Engineering | SpeakX*
+- Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
+- Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
+- GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
+- Short-form video, gamification, autoplay and media playback to 5M+ users.
+
+**CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
+*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
+- Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
+- Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
+- Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
+
+**Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
+*Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
+
+---
+
 ### 🛠️ Core Stack Matrix
 
 <div align="center">
@@ -83,7 +114,7 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 ### 🚀 Intelligence Systems (Featured)
 
 <details open>
-<summary><b>🧠 AI RAG Assistant / GyaniOwl (CleverOwl)</b> — <i>The Neural Retrieval Engine</i></summary>
+<summary><b>🧠 AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
 <br />
 
 A high-performance retrieval-augmented generation system designed for context-aware automation — a multi-tenant RAG chat agent that answers from a company's own data, with a Python/FastAPI backend and a Next.js chat UI.
@@ -92,7 +123,7 @@ A high-performance retrieval-augmented generation system designed for context-aw
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-<i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a> (formerly ai-assistant).</i>
+<i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a>.</i>
 </details>
 
 <details>
@@ -118,18 +149,6 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
   <li><b>Stack:</b> Node.js, TypeScript, Python.</li>
 </ul>
 <a href="https://github.com/kshivam1177/android-mcp-framwork">kshivam1177/android-mcp-framwork →</a>
-</details>
-
-<details>
-<summary><b>🚀 Deployment Manager</b> — <i>Release Automation for 30+ Multi-Tenant Servers</i></summary>
-<br />
-
-Cut full web and API deployments from 1.5–2 hours to 20–30 minutes, with one person monitoring.
-<ul>
-  <li><b>One pipeline:</b> replaced manual builds and Azure Pipelines with one centralised GitHub Actions pipeline (some servers host around 100 companies each).</li>
-  <li><b>Safe rollouts:</b> deploy to one server or all by company code, in parallel batches, skipping offline servers, isolating failures, one summary email.</li>
-  <li><b>No per-server setup:</b> one build runner produces versioned artifacts; deploy runners are auto-discovered by shared label and onboarded by an install script that fetches its own token; a servers.json file drives the run form.</li>
-</ul>
 </details>
 
 <details>
@@ -168,34 +187,6 @@ Voice agent for college admission enquiries, designed on Pipecat with Plivo call
 
 ---
 
-### 💼 Work Experience
-
-**Contract & Freelance — Jun 2026 – Oct 2026**
-- **CBO ERP Limited (Contract), Aug–Oct 2026:** sole owner of the GitHub Actions pipeline — deployments across 30+ servers cut from 1.5–2 hours to 20–30 minutes. Shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app. Led 2–3 developers on architecture, standards and reviews.
-- **Savera Storewell (Freelance), Jun 2026:** built Savera Staff — relationship-manager login and live tracking with a multi-level employee hierarchy — plus a Next.js admin backend.
-
-**Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026**
-*Senior Software Engineer – Mobile Platform & Backend Systems*
-- SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
-- Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
-- Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
-- Mentored 2–3 engineers; led design discussions and code reviews.
-
-**IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023**
-*Senior Software Engineer – Mobile Product Engineering | SpeakX*
-- Led and mentored 6 engineers on a weekly release cycle, owning roadmap, architecture and quality.
-- Backend-driven dynamic UI (reusable JSON rendering components) — feature delivery cut 50%+, no app-store releases needed.
-- GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends — personalised learning for 5M+ users.
-- Short-form video, gamification, autoplay and media playback to 5M+ users.
-
-**CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
-*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
-- Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
-- Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
-- Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
-
-**Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
-*Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
 
 ---
 
