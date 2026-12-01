@@ -63,10 +63,12 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 - Held a weekly release cycle for 6 engineers while owning the roadmap, architecture and quality.
 
 ### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
-*Senior Software Engineer, Mobile Platform Engineering | CBO SFA (Promoted)* | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
+*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (Android & iOS) — Jan 2020 – Sep 2021 (On-site)* | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [iOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 - Moved a field app with 330K+ daily active users from Android to Flutter in under 6 months, improving release velocity, crash stability and code reuse.
 - Kept field teams productive without connectivity with an offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations and runtime validations.
-- Earlier as Software Engineer (CBO SFA & HairFact): migrated native Android to Flutter and built payments, push, Firebase, crash reporting and ERP integrations.
+
+*Software Engineer – Mobile Engineering | CBO SFA Native & HairFact (Android & iOS) — Oct 2017 – Dec 2019*
+- Migrated native Android apps to Flutter with modular architecture and state management → payments, push notifications, Firebase chat, crash reporting and ERP integrations on one codebase.
 
 ### Timble Technologies, New Delhi — Mar 2017 – Sep 2017
 *Software Engineer, Android | Delhi Ford*

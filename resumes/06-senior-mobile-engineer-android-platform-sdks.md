@@ -43,6 +43,7 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 - Led and mentored 6 engineers, maintaining a weekly release cycle across Android and iOS platforms.
 - Owned the technical roadmap, architecture decisions, feature planning and engineering quality across mobile.
 - Architected a backend-driven dynamic UI system with reusable JSON rendering components → feature delivery 50%+ faster, with no app-store releases needed.
+- Built user management and push backends, plus GenAI English exercise generation and audio pronunciation evaluation APIs → personalised feedback for learners at scale.
 - Built short-form video, gamification, autoplay and media playback → a learning experience that reached 5M+ users.
 
 ### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
