@@ -142,7 +142,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 ### 🧑‍💻 Personal Projects
 
 <details open>
-<summary><img src="assets/clever-owl-icon.svg" width="20" height="20" alt="AI - Clever Owl" /> <b>AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
+<summary><img src="assets/clever-owl-icon.svg" width="20" height="20" alt="AI - Clever Owl" /> <b>AI - Clever Owl</b> — <i>The Neural Retrieval Ai Agent</i></summary> | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo</a> | <a href="https://ai-clever-owl.navnitblister.com/">Live</a>
 <br />
 
 A single-tenant AI assistant that answers questions from a company's own documents (PDF, Word, text, Excel), connects to its database to answer real-time questions, calls APIs on request, and sends scheduled reports — with a Python/FastAPI backend and a Next.js chat UI.
@@ -154,14 +154,13 @@ A single-tenant AI assistant that answers questions from a company's own documen
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-<img src="assets/clever-owl-icon.svg" width="20" height="20" alt="AI - Clever Owl" /> <b>AI - Clever Owl</b> — Single-Tenant AI Assistant | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo</a> | <a href="https://ai-clever-owl.navnitblister.com/">Live</a>
 </details>
 
 
 
 
 <details>
-<summary><b>🦊 ReviewFox</b> — <i>AI Pull Request Review Agent — Deployed</i></summary>
+<summary><b>🦊 ReviewFox</b> — <i>AI Pull Request Review Agent</i> | <a href="https://github.com/kshivam1177/ai-review-fox">Repo</a> | <a href="https://ai-review-fox.navnitblister.com/">Live</a></summary>
 <br />
 
 Automated first-pass code review, with no human trigger.
@@ -171,7 +170,7 @@ Automated first-pass code review, with no human trigger.
   <li><b>Triage-ready:</b> three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.</li>
   <li><b>Low cost, on-policy:</b> provider-agnostic LLM engine with a free-tier path (Groq), per-repo guardrails, and a knowledge base of past review replies with memory maintenance.</li>
 </ul>
-🦊 <b>ReviewFox</b> — AI Pull Request Review Agent | <a href="https://github.com/kshivam1177/ai-review-fox">Repo</a> | <a href="https://ai-review-fox.navnitblister.com/">Live</a>
+
 </details>
 
 <details>
