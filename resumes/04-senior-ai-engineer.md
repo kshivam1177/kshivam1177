@@ -1,0 +1,69 @@
+# Shivam Kumar
+**Senior AI Engineer | Agentic AI · RAG · MCP · LLM Platforms · Python**
+New Delhi, India (open to remote) | +91-7065233064 | kshivam1177@gmail.com | linkedin.com/in/kshivam1177 | github.com/kshivam1177
+
+## Summary
+AI engineer who ships agents and RAG systems to production and has the platform depth to keep them running. 9+ years building at scale: apps for 330K+ daily users and 5M+ learners, a notification platform sending 2–3 million messages a day. Recently built and deployed an AI pull-request review agent, a RAG chat agent and an open-source MCP server with 58 tools, and cut a 30+ server release process from 2 hours to 20–30 minutes. AI-native every day with Claude Code, Codex, Antigravity and GitHub Copilot (custom skills, sub-agents, MCP servers, hooks).
+
+**Selected Impact:** 58-tool MCP server (open source): lets AI coding agents build, run and test Android apps end to end | ReviewFox, deployed: reviews every pull request automatically and posts inline comments, with no human trigger | Release automation, 30+ servers: full deployments cut from 1.5–2 hours to 20–30 minutes | SDK platform, 10+ enterprise apps: client integration cut from 1 week to 1–2 days; 2–3M notifications a day at a 90% delivery rate
+
+## Core Skills
+- **Agentic AI & LLM:** agent design, tool calling, MCP servers, RAG, embeddings, vector search, prompt engineering, conversational memory, provider-agnostic LLM routing (OpenAI, Groq), guardrails, GenAI product features
+- **AI-Native Development:** Claude Code, Codex, Antigravity, GitHub Copilot; custom skills, sub-agents, MCP servers, hooks, slash commands, system instructions
+- **Backend & Data:** Python, FastAPI, Node.js, TypeScript, Next.js, REST, GraphQL, MySQL, Redis, RabbitMQ, Spring Boot
+- **Cloud & DevOps:** AWS, Docker, Kubernetes, GitHub Actions (self-hosted runners), CI/CD, Azure Pipelines, Jenkins, Fastlane, Xcode Cloud
+- **Mobile:** Flutter, Dart, Kotlin, Swift, React Native, offline-first sync, cross-platform SDKs
+- **Engineering:** system design, event-driven services, Clean Architecture, testing, code reviews, mentoring
+- **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama)
+
+## AI Projects
+**ReviewFox: AI Pull Request Review Agent | GitHub Actions, REST API, LLM (Groq free tier) | Deployed**
+- Automated first-pass code review: the agent posts inline GitHub comments on architecture, naming, and each repo's own guidelines, with no human trigger.
+- Zero-touch: a GitHub Actions workflow calls one REST endpoint on PR creation; review and comment posting run fully in the backend.
+- Triage-ready output: three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.
+
+**AI-Powered RAG Chat Agent | Python, FastAPI, OpenAI APIs, Vector Search, Next.js | Deployed**
+- Gave a company a chat agent that answers from its own data, with a Python backend and a Next.js chat UI.
+- Kept answers grounded: ingestion pipelines turn PDFs, documents, CSVs, API specs and database schemas into embeddings and vector search, with retrieval orchestration, conversational memory and configurable LLM providers.
+
+**AndroidBuildMCP (open source) | Node.js, TypeScript, Python**
+- Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
+
+**Deployment Manager: Release Automation for 30+ Multi-Tenant Servers | GitHub Actions, self-hosted runners, Bash**
+- Cut full web and API deployments from 1.5–2 hours to 20–30 minutes with one person monitoring, replacing manual builds and Azure Pipelines with one centralised pipeline (some servers host around 100 companies each).
+- Made rollouts safe at scale: deploy to one server or all by company code, in parallel batches, skipping offline servers, isolating failures and sending one summary email.
+
+## Experience
+
+### Contract & Freelance — Jun 2026 – Oct 2026
+**CBO ERP Limited (Contract) — Aug 2026 – Oct 2026**
+- Cut web and API release time from 1.5–2 hours to 20–30 minutes across 30+ servers as the sole owner of the GitHub Actions pipeline (see Deployment Manager).
+- Brought AI and automation to field users: shipped a RAG chatbot, scan-based sales upload and face-scan attendance in the offline-first Flutter app.
+
+**Savera Storewell (Freelance) — Jun 2026**
+- Delivered Savera Staff, an app that tracks relationship managers across a multi-level hierarchy and lets production staff log in with their own credentials, with a Next.js admin backend.
+
+### Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026
+**Senior Software Engineer, Mobile Platform & Backend Systems**
+- Cut client SDK integration time from 1 week to 1–2 days by leading SDKs built from scratch for Android, iOS, React Native, Flutter and web, adopted by 10+ enterprise apps.
+- Delivered 2–3 million notifications a day for 8–10 clients at a 90% delivery rate by architecting the campaign platform on Kubernetes, Docker, Redis, RabbitMQ and AWS.
+- Gave clients visibility into data sync with webhook products, customer data reconciliation, a sent-vs-received events dashboard, reports and mismatch alerts.
+- Grew a team of 2–3 engineers through mentoring, design discussions and code reviews.
+
+### IvyPods Technologies (Yellow Class), Gurugram — Oct 2021 – Aug 2023
+**Senior Software Engineer, Mobile Product Engineering | SpeakX**
+- Cut feature delivery time by 50%+ and removed the wait for app store releases with a backend-driven dynamic UI built on reusable JSON rendering components.
+- Personalised learning for 5M+ users with GenAI English exercise generation and audio pronunciation evaluation APIs, plus user management and push backends.
+- Held a weekly release cycle for 6 engineers while owning the roadmap, architecture and quality.
+
+### CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021
+**Senior Software Engineer, Mobile Platform Engineering | CBO SFA (Promoted)**
+- Moved a field app with 330K+ daily active users from Android to Flutter in under 6 months, improving release velocity, crash stability and code reuse.
+- Kept field teams productive without connectivity with an offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations and runtime validations.
+- Earlier as Software Engineer (CBO SFA & HairFact): migrated native Android to Flutter and built payments, push, Firebase, crash reporting and ERP integrations.
+
+### Timble Technologies, New Delhi — Mar 2017 – Sep 2017
+**Software Engineer, Android | Delhi Ford:** built service booking, comparison workflows and background processing.
+
+## Education
+Bachelor of Computer Applications (BCA), Indira Gandhi National Open University — 2020
