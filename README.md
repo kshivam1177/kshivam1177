@@ -190,7 +190,7 @@ Built a chunking pipeline on FFmpeg and Real-ESRGAN — full-length episodes enh
 ### 🌍 Open Source
 
 <details>
-<summary><b>🤖 AndroidBuildMCP</b> — <i>Open-source MCP server — 58 tools</i></summary>
+<summary><b>🤖 AndroidMCP-Framwork</b> — <i>Open-source MCP server — 58 tools</i></summary>
 <br />
 
 Gave AI coding agents 58 tools across 11 workflows to build, run and test Android apps end to end, through adb and uiautomator2, plus Compose scaffolding; verified with unit tests and MCP smoke tests.
@@ -202,7 +202,7 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
 </details>
 
 - **Gravitas — PR #127 (open, awaiting maintainer review):** first-class Kotlin, Swift and Dart/Flutter verification support. 14 files, +2181/−58, 34 new tests, full suite 655 OK. — https://github.com/udaysharmadev/Gravitas/pull/127
-- **AndroidBuildMCP / test-orbit:** open-source MCP server + natural-language test automation for Android — https://github.com/kshivam1177/android-mcp-framwork
+- **AndroidMCP-Framwork / test-orbit:** open-source MCP server + natural-language test automation for Android — https://github.com/kshivam1177/android-mcp-framwork
 - **Other repos:** yc_video_player, yc_video_editor, yc_player_platform_interface (Flutter video player forks, Dart).
 
 ---
