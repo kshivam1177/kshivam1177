@@ -128,11 +128,10 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 - SpeakX app: [Google Play](https://play.google.com/store/apps/details?id=yellowclass.kids.live&hl=en_IN) · [App Store](https://apps.apple.com/in/app/speakx-english-speaking-app/id6756059415)
 
 **CBO ERP Limited, New Delhi — Oct 2017 – Sep 2021**
-*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)*
+*Senior Software Engineer – Mobile & Platform Systems | CBO SFA (promoted Jan 2020) · Software Engineer – Mobile Engineering (Oct 2017 – Dec 2019)* | [Android](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [IOS](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 - Led the Android-to-Flutter migration of a field app with 330K+ daily active users — completed in under 6 months, with gains in release velocity, crash stability and code reuse.
 - Offline-first, backend-driven platform: SQLite sync, GPS tracking, multimedia presentations, runtime validations.
 - Push notifications, payments, CI/CD (GitHub Actions, Xcode Cloud), New Relic monitoring, Firebase chat, crash reporting, ERP integrations.
-- CBO SFA app: [Google Play](https://play.google.com/store/apps/details?id=com.cbo.moibile_reporting_new&hl=en_IN) · [App Store](https://apps.apple.com/in/app/cbo-sfa/id1562996802)
 
 **Timble Technologies, New Delhi — Mar 2017 – Sep 2017**
 *Software Engineer – Android | Delhi Ford:* service booking, comparison workflows, background processing.
