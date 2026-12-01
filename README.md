@@ -5,13 +5,11 @@
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=2F7D7A&background=ffffff&center=true&vCenter=true&width=1000&lines=Senior+Ai+Engineer;Agentic+AI+%C2%B7+RAG+%C2%B7+MCP+%C2%B7+LLM+Platforms+%C2%B7+Python;Mobile+%26+Backend+Systems" alt="Typing SVG" />
   </p>
 
-  <table align="center">
-    <tr>
-      <td align="center"><a href="https://linkedin.com/in/kshivam1177"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="18" height="18" alt="LinkedIn" /> LinkedIn</a></td>
-      <td align="center"><a href="mailto:kshivam1177@gmail.com"><img src="https://cdn.simpleicons.org/gmail/D14836" width="18" height="18" alt="Email" /> Email</a></td>
-      <td align="center"><a href="tel:+917065233064">📱 Mobile</a></td>
-    </tr>
-  </table>
+  <p>
+    <a href="https://linkedin.com/in/kshivam1177"><img src="assets/linkedin-chip.svg" alt="LinkedIn" /></a>
+    <a href="mailto:kshivam1177@gmail.com"><img src="assets/email-chip.svg" alt="Email" /></a>
+    <a href="tel:+917065233064"><img src="assets/mobile-chip.svg" alt="Mobile" /></a>
+  </p>
 </div>
 
 ---
