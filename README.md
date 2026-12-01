@@ -203,11 +203,11 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
   <li><b>Companion project:</b> a natural-language test framework that drives Android apps from plain-language steps using LLMs and uiautomator2 (now test-orbit).</li>
   <li><b>Stack:</b> Node.js, TypeScript, Python.</li>
 </ul>
-<b>AndroidMCP-Framwork</b> | <a href="https://github.com/kshivam1177/android-mcp-framwork">Repo Link</a>
+🤖 <b>AndroidMCP-Framwork</b> — Open-source MCP server for Android, 58 tools | <a href="https://github.com/kshivam1177/android-mcp-framwork">Repo</a> | <a href="https://www.npmjs.com/package/androidmcp-framework">npm</a>
 </details>
 
 - **Gravitas — PR #127 (open, awaiting maintainer review):** first-class Kotlin, Swift and Dart/Flutter verification support. 14 files, +2181/−58, 34 new tests, full suite 655 OK. — https://github.com/udaysharmadev/Gravitas/pull/127
-- **AndroidMCP-Framwork / test-orbit:** open-source MCP server + natural-language test automation for Android — [Repo Link](https://github.com/kshivam1177/android-mcp-framwork)
+- **AndroidMCP-Framwork / test-orbit:** open-source MCP server + natural-language test automation for Android — [Repo](https://github.com/kshivam1177/android-mcp-framwork) · [npm](https://www.npmjs.com/package/androidmcp-framework)
 - **Other repos:** yc_video_player, yc_video_editor, yc_player_platform_interface (Flutter video player forks, Dart).
 
 ---
