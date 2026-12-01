@@ -115,6 +115,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 *Senior Software Engineer – Mobile Platform & Backend Systems*
 - SDKs adopted by 10+ enterprise apps; integration 1 week → 1–2 days.
 - SDKs: [Android-SK](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) · [Web-SDK](https://www.npmjs.com/package/xeno-sdk-web) · [Flutter-SDK](https://pub.dev/packages/xeno_flutter) · iOS-SDK (XenoIos) · React Native - SDK (react-native-xeno)
+- SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
 - Notification platform: 2–3M/day for 8–10 clients at 90% delivery (Kubernetes, Docker, Redis, RabbitMQ, AWS).
 - Webhook products, data reconciliation, sent-vs-received dashboards and mismatch alerts.
 - Mentored 2–3 engineers; led design discussions and code reviews.
@@ -150,7 +151,7 @@ A high-performance retrieval-augmented generation system designed for context-aw
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-<i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a>.</i><br />
+<b>AI - Clever Owl</b> | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo Link</a><br />
 <i>Live: <a href="https://ai-clever-owl.navnitblister.com/">ai-clever-owl.navnitblister.com</a></i>
 </details>
 
@@ -168,7 +169,8 @@ Automated first-pass code review, with no human trigger.
   <li><b>Triage-ready:</b> three severities (Blocker, Warning, Good to have), each with the rule, source, confidence and a suggested diff.</li>
   <li><b>Low cost, on-policy:</b> provider-agnostic LLM engine with a free-tier path (Groq), per-repo guardrails, and a knowledge base of past review replies with memory maintenance.</li>
 </ul>
-<i>Live: <a href="https://ai-review-fox.navnitblister.com/">ai-review-fox.navnitblister.com</a></i>
+<i>Live: <a href="https://ai-review-fox.navnitblister.com/">ai-review-fox.navnitblister.com</a></i><br />
+<b>ReviewFox</b> | <a href="https://github.com/kshivam1177/ai-review-fox">Repo Link</a>
 </details>
 
 <details>
@@ -176,6 +178,8 @@ Automated first-pass code review, with no human trigger.
 <br />
 
 Voice agent for college admission enquiries, designed on Pipecat with Plivo calling. Inbound admission enquiry first, then outbound follow-up. Design stage — not yet shipped as a product.
+<br />
+<b>Voice AI Agent</b> | <a href="https://github.com/kshivam1177/ai-voice-agent">Repo Link</a>
 </details>
 
 <details>
@@ -198,11 +202,11 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
   <li><b>Companion project:</b> a natural-language test framework that drives Android apps from plain-language steps using LLMs and uiautomator2 (now test-orbit).</li>
   <li><b>Stack:</b> Node.js, TypeScript, Python.</li>
 </ul>
-<a href="https://github.com/kshivam1177/android-mcp-framwork">kshivam1177/android-mcp-framwork →</a>
+<b>AndroidMCP-Framwork</b> | <a href="https://github.com/kshivam1177/android-mcp-framwork">Repo Link</a>
 </details>
 
 - **Gravitas — PR #127 (open, awaiting maintainer review):** first-class Kotlin, Swift and Dart/Flutter verification support. 14 files, +2181/−58, 34 new tests, full suite 655 OK. — https://github.com/udaysharmadev/Gravitas/pull/127
-- **AndroidMCP-Framwork / test-orbit:** open-source MCP server + natural-language test automation for Android — https://github.com/kshivam1177/android-mcp-framwork
+- **AndroidMCP-Framwork / test-orbit:** open-source MCP server + natural-language test automation for Android — [Repo Link](https://github.com/kshivam1177/android-mcp-framwork)
 - **Other repos:** yc_video_player, yc_video_editor, yc_player_platform_interface (Flutter video player forks, Dart).
 
 ---

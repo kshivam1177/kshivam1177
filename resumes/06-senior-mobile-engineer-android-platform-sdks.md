@@ -29,6 +29,7 @@ Senior Android engineer with 9+ years of mobile engineering experience across na
 ### Xeno Private Limited, New Delhi (Remote) — Sep 2023 – Jan 2026
 **Senior Software Engineer – Mobile Platform & Backend Systems**
 - Led architecture and delivery of the [Android SDK](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) — alongside iOS, [Flutter](https://pub.dev/packages/xeno_flutter), and React Native counterparts — adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
+- SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
 - Architected reusable mobile platform components and SDK capabilities, improving integration consistency, developer experience, and maintainability across multiple client applications.
 - Engineered SDK reliability (retries, offline queue, crash safety) and performance (startup, battery, network use), and built the CI/CD pipeline that builds and publishes the SDKs → versioned releases with changelogs, backed by integration docs, sample apps, and direct support for client engineers.
 - Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ, and AWS → 2–3M notifications a day for 8–10 clients at a 90% delivery rate.

@@ -46,6 +46,7 @@ AI engineer who ships agents and RAG systems to production and has the platform 
 ### Xeno Private Limited, New Delhi — Sep 2023 – Jan 2026
 **Senior Software Engineer, Mobile Platform & Backend Systems**
 - Cut client SDK integration time from 1 week to 1–2 days by leading SDKs built from scratch for [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0), iOS, React Native, [Flutter](https://pub.dev/packages/xeno_flutter) and [web](https://www.npmjs.com/package/xeno-sdk-web), adopted by 10+ enterprise apps.
+- SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
 - Delivered 2–3 million notifications a day for 8–10 clients at a 90% delivery rate by architecting the campaign platform on Kubernetes, Docker, Redis, RabbitMQ and AWS.
 - Gave clients visibility into data sync with webhook products, customer data reconciliation, a sent-vs-received events dashboard, reports and mismatch alerts.
 - Grew a team of 2–3 engineers through mentoring, design discussions and code reviews.

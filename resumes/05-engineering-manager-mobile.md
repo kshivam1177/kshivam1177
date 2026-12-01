@@ -27,6 +27,7 @@ Engineering manager for mobile with 9+ years building large-scale mobile and bac
 ### Xeno Private Limited, New Delhi (Remote) — Sep 2023 – Jan 2026
 **Senior Software Engineer – Mobile Platform & Backend Systems**
 - Led the architecture and end-to-end delivery of cross-platform SDKs for [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0), iOS, [Flutter](https://pub.dev/packages/xeno_flutter), and React Native → adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
+- SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
 - Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ, and AWS, with event ingestion and real-time delivery → 2–3M notifications a day for 8–10 clients at a 90% delivery rate.
 - Built webhook products and customer data reconciliation with sent-vs-received dashboards, client reconciliation reports, and alerts on data mismatches → clients could see and trust their data sync.
 - Mentored 2–3 engineers; led technical design discussions and code reviews across the platform team, driving engineering best practices.

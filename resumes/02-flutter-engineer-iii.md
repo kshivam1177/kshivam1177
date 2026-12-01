@@ -29,6 +29,7 @@ Flutter engineer with 9+ years shipping Flutter, Android, and iOS products at sc
 ### Xeno Private Limited, New Delhi (Remote) — Sep 2023 – Jan 2026
 **Senior Software Engineer – Mobile Platform & Backend Systems**
 - Built cross-platform SDKs from scratch for [Flutter](https://pub.dev/packages/xeno_flutter), [Android](https://guide.sonatype.com/component/maven/com.getxeno.sdk%3Axeno-android/1.0.0) (native), iOS (native), React Native, and [web](https://www.npmjs.com/package/xeno-sdk-web) → adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
+- SDK capabilities: notification SDK, deeplinks, click tracking and uninstall tracking.
 - Engineered SDK reliability (retries, offline queue, crash safety) and performance (startup, battery, network use), and built the CI/CD pipeline that builds and publishes the SDKs → versioned releases with changelogs, backed by integration docs, sample apps, and direct support for client engineers.
 - Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ, and AWS → 2–3M notifications a day for 8–10 clients at a 90% delivery rate.
 - Mentored 2–3 engineers; led technical design discussions and code reviews across the platform team.
