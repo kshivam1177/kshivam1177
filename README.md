@@ -142,7 +142,7 @@ Details for each are in Personal Projects, Work Experience, and Open Source belo
 ### 🧑‍💻 Personal Projects
 
 <details open>
-<summary><b>🧠 AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
+<summary><img src="assets/clever-owl-icon.svg" width="20" height="20" alt="AI - Clever Owl" /> <b>AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
 <br />
 
 A single-tenant AI assistant that answers questions from a company's own documents (PDF, Word, text, Excel), connects to its database to answer real-time questions, calls APIs on request, and sends scheduled reports — with a Python/FastAPI backend and a Next.js chat UI.
@@ -154,7 +154,7 @@ A single-tenant AI assistant that answers questions from a company's own documen
   <li><b>Production use:</b> the same approach shipped as the RAG chatbot inside the CBO ERP offline-first Flutter app.</li>
   <li><b>Stack:</b> FastAPI, OpenAI APIs, vector search, Next.js, PostgreSQL + pgvector.</li>
 </ul>
-🧠 <b>AI - Clever Owl</b> — Single-Tenant AI Assistant | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo</a> | <a href="https://ai-clever-owl.navnitblister.com/">Live</a>
+<img src="assets/clever-owl-icon.svg" width="20" height="20" alt="AI - Clever Owl" /> <b>AI - Clever Owl</b> — Single-Tenant AI Assistant | <a href="https://github.com/kshivam1177/ai-clever-owl">Repo</a> | <a href="https://ai-clever-owl.navnitblister.com/">Live</a>
 </details>
 
 
