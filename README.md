@@ -62,6 +62,7 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 ---
 
+
 ### 🛠️ Core Stack Matrix
 
 <div align="center">
@@ -109,9 +110,26 @@ Senior Engineer with **9+ years** of expertise in architecting high-scale mobile
 
 **Currently building hands-on:** LangGraph, evals and tracing (RAGAS, Langfuse), vector databases (pgvector), hybrid search and reranking, local models (Ollama), Kubernetes.
 
+**Exploring:** self-improving agents (autonomous loops for code optimisation) · Edge AI (lightweight LLMs on mobile, offline intelligence) · Graph-RAG (structured knowledge graphs beyond vector similarity).
+
 ---
 
-### 🚀 Intelligence Systems (Featured)
+
+### ⭐ Featured / Highlights
+
+| Project | What it is | Impact |
+| --- | --- | --- |
+| **AI - Clever Owl** | Multi-tenant RAG chat agent — answers from a company's own data | Deployed; grounded answers with conversational memory |
+| **ReviewFox** | AI pull-request review agent | Deployed; zero-touch, reviews every PR automatically |
+| **AndroidBuildMCP** | Open-source MCP server for Android | 58 tools across 11 workflows |
+| **Cross-Platform SDK Platform** (Xeno) | SDKs for Android, iOS, React Native, Flutter, web | 10+ enterprise apps; integration 1 week → 1–2 days |
+| **Notification & Campaign Platform** (Xeno) | Real-time notification processing | 2–3M notifications/day for 8–10 clients at 90% delivery |
+
+Details for each are in Personal Projects, Work Experience, and Open Source below.
+
+---
+
+### 🧑‍💻 Personal Projects
 
 <details open>
 <summary><b>🧠 AI - Clever Owl</b> — <i>The Neural Retrieval Engine</i></summary>
@@ -125,6 +143,9 @@ A high-performance retrieval-augmented generation system designed for context-aw
 </ul>
 <i>Repo is private: <a href="https://github.com/kshivam1177/ai-clever-owl">kshivam1177/ai-clever-owl</a>.</i>
 </details>
+
+
+
 
 <details>
 <summary><b>🦊 ReviewFox</b> — <i>AI Pull Request Review Agent — Deployed</i></summary>
@@ -140,6 +161,24 @@ Automated first-pass code review, with no human trigger.
 </details>
 
 <details>
+<summary><b>🎙️ Voice AI Agent</b> — <i>Real-time Conversational Flow — in design</i></summary>
+<br />
+
+Voice agent for college admission enquiries, designed on Pipecat with Plivo calling. Inbound admission enquiry first, then outbound follow-up. Design stage — not yet shipped as a product.
+</details>
+
+<details>
+<summary><b>🎬 Video enhancement pipeline</b> — <i>FFmpeg / Real-ESRGAN</i></summary>
+<br />
+
+Built a chunking pipeline on FFmpeg and Real-ESRGAN — full-length episodes enhanced automatically, chunk by chunk.
+</details>
+
+---
+
+### 🌍 Open Source
+
+<details>
 <summary><b>🤖 AndroidBuildMCP</b> — <i>Open-source MCP server — 58 tools</i></summary>
 <br />
 
@@ -151,52 +190,12 @@ Gave AI coding agents 58 tools across 11 workflows to build, run and test Androi
 <a href="https://github.com/kshivam1177/android-mcp-framwork">kshivam1177/android-mcp-framwork →</a>
 </details>
 
-<details>
-<summary><b>📱 Cross-Platform SDK Platform</b> — <i>Xeno — 10+ enterprise apps</i></summary>
-<br />
-
-Built cross-platform SDKs from scratch for Android (native), iOS (native), React Native, Flutter and web — adopted by 10+ enterprise apps, cutting client integration time from 1 week to 1–2 days.
-<ul>
-  <li><b>Reliability:</b> retries, offline queue, crash safety; performance on startup, battery and network use.</li>
-  <li><b>Release:</b> CI/CD pipeline with versioned releases and changelogs, integration docs, sample apps, direct support for client engineers.</li>
-</ul>
-</details>
-
-<details>
-<summary><b>🔔 Notification & Campaign Platform</b> — <i>2–3M notifications/day</i></summary>
-<br />
-
-Architected the notification and campaign processing platform on Kubernetes, Docker, Redis, RabbitMQ and AWS, with event ingestion and real-time delivery — 2–3M notifications a day for 8–10 clients at a 90% delivery rate. Plus webhook products, customer data reconciliation, sent-vs-received dashboards, reports and mismatch alerts.
-</details>
-
-<details>
-<summary><b>🎙️ Voice AI Agent</b> — <i>Real-time Conversational Flow — in design</i></summary>
-<br />
-
-Voice agent for college admission enquiries, designed on Pipecat with Plivo calling. Inbound admission enquiry first, then outbound follow-up. Design stage — not yet shipped as a product.
-</details>
-
----
-
-### 🧪 Current AI Research
-
-*   **Self-Improving Agents:** Exploring autonomous loops for code optimization.
-*   **Edge AI:** Deploying lightweight LLMs on mobile devices for offline intelligence.
-*   **Graph-RAG:** Moving beyond vector similarity to structured knowledge graphs.
-*   **Evals & tracing:** RAGAS, Langfuse, hybrid search and reranking, pgvector.
-
----
-
-
----
-
-### 🌍 Open Source
-
 - **Gravitas — PR #127 (open, awaiting maintainer review):** first-class Kotlin, Swift and Dart/Flutter verification support. 14 files, +2181/−58, 34 new tests, full suite 655 OK. — https://github.com/udaysharmadev/Gravitas/pull/127
 - **AndroidBuildMCP / test-orbit:** open-source MCP server + natural-language test automation for Android — https://github.com/kshivam1177/android-mcp-framwork
 - **Other repos:** yc_video_player, yc_video_editor, yc_player_platform_interface (Flutter video player forks, Dart).
 
 ---
+
 
 ### 🎓 Education
 
