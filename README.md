@@ -230,5 +230,5 @@ Bachelor of Computer Applications (BCA), Indira Gandhi National Open University 
 <div align="center">
   <img src="https://raw.githubusercontent.com/ashish-shukla/ashish-shukla/master/assets/terminal.gif" width="600" />
   <br/>
-  <sub>System Status: <b>Operational</b> | <b>AI Integrated</b></sub>
+  <sub>Status: <b>Open to Work</b> | <b>Available Immediately</b> | <b>Remote</b></sub>
 </div>
